@@ -1,0 +1,1 @@
+var e=`/assets/logo-CsVTV_rc.png`;export{e as t};

@@ -1,0 +1,1 @@
+import{r as e,x as t}from"./getAddress-BJWDanEh.js";function n(n,r){if(!e(n,{strict:!1}))throw new t({address:n});if(!e(r,{strict:!1}))throw new t({address:r});return n.toLowerCase()===r.toLowerCase()}export{n as t};
